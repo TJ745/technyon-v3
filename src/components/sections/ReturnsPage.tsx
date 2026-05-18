@@ -53,7 +53,10 @@ export default function ReturnsPage() {
               {RETURNS_PAGE.headingHighlight}
             </span>
           </h1>
-          <p className="mt-4 max-w-lg text-base leading-relaxed" style={{ color: "#a08890" }}>
+          <p
+            className="mt-4 max-w-lg text-base leading-relaxed"
+            style={{ color: "#a08890" }}
+          >
             {RETURNS_PAGE.subheading}
           </p>
         </motion.div>
@@ -74,7 +77,8 @@ export default function ReturnsPage() {
           <p
             className="font-display text-7xl font-semibold md:text-8xl"
             style={{
-              background: "linear-gradient(135deg, #d4a843 0%, #f0c060 50%, #d4a843 100%)",
+              background:
+                "linear-gradient(135deg, #d4a843 0%, #f0c060 50%, #d4a843 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -130,7 +134,10 @@ export default function ReturnsPage() {
                   }
                 >
                   {condition.eligible ? (
-                    <Check className="h-3.5 w-3.5" style={{ color: "#22c55e" }} />
+                    <Check
+                      className="h-3.5 w-3.5"
+                      style={{ color: "#22c55e" }}
+                    />
                   ) : (
                     <X className="h-3.5 w-3.5" style={{ color: "#ef4444" }} />
                   )}
@@ -138,11 +145,16 @@ export default function ReturnsPage() {
                 <div>
                   <p
                     className="mb-1 text-sm font-semibold"
-                    style={{ color: condition.eligible ? "#f5f0f2" : "#a08890" }}
+                    style={{
+                      color: condition.eligible ? "#f5f0f2" : "#a08890",
+                    }}
                   >
                     {condition.title}
                   </p>
-                  <p className="text-xs leading-relaxed" style={{ color: "#a08890" }}>
+                  <p
+                    className="text-xs leading-relaxed"
+                    style={{ color: "#a08890" }}
+                  >
                     {condition.description}
                   </p>
                 </div>
@@ -178,7 +190,8 @@ export default function ReturnsPage() {
                 <span
                   className="font-display text-3xl font-semibold leading-none shrink-0"
                   style={{
-                    background: "linear-gradient(135deg, #d4a843 0%, #f0c060 100%)",
+                    background:
+                      "linear-gradient(135deg, #d4a843 0%, #f0c060 100%)",
                     WebkitBackgroundClip: "text",
                     WebkitTextFillColor: "transparent",
                     backgroundClip: "text",
@@ -188,10 +201,16 @@ export default function ReturnsPage() {
                   {s.step}
                 </span>
                 <div>
-                  <p className="mb-1 text-sm font-semibold" style={{ color: "#f5f0f2" }}>
+                  <p
+                    className="mb-1 text-sm font-semibold"
+                    style={{ color: "#f5f0f2" }}
+                  >
                     {s.title}
                   </p>
-                  <p className="text-sm leading-relaxed" style={{ color: "#a08890" }}>
+                  <p
+                    className="text-sm leading-relaxed"
+                    style={{ color: "#a08890" }}
+                  >
                     {s.description}
                   </p>
                 </div>
@@ -210,7 +229,11 @@ export default function ReturnsPage() {
         >
           {[
             { label: "FAQ", href: "/faq", desc: "Common questions answered" },
-            { label: "Warranty Policy", href: "/warranty", desc: "2-year coverage details" },
+            {
+              label: "Warranty Policy",
+              href: "/warranty",
+              desc: "1-year coverage details",
+            },
           ].map((link) => (
             <Link
               key={link.href}

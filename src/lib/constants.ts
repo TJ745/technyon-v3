@@ -42,7 +42,7 @@ export const SITE = {
   emailFrom: "Technyon Contact <onboarding@resend.dev>",
 
   /** Email address that receives contact form submissions */
-  contactEmail: "technyon@gmail.com",
+  contactEmail: "argrouplondon7@gmail.com",
 
   /** Phone number displayed in the Contact section */
   phone: "+1 (800) TECHNYON",

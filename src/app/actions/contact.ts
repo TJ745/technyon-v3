@@ -20,7 +20,7 @@ export type ContactFormState = {
 };
 
 export async function submitContactForm(
-  formData: FormData
+  formData: FormData,
 ): Promise<ContactFormState> {
   const name = formData.get("name")?.toString().trim();
   const email = formData.get("email")?.toString().trim();
@@ -73,7 +73,7 @@ export async function submitContactForm(
           </div>
 
           <p style="margin-top: 32px; color: #a08890; font-size: 12px; text-align: center;">
-            © 2025 ${SITE.name}. All rights reserved.
+            © 2026 ${SITE.name}. All rights reserved.
           </p>
         </div>
       `,

@@ -56,7 +56,10 @@ export default function FaqPage() {
               {FAQ_PAGE.headingHighlight}
             </span>
           </h1>
-          <p className="mt-4 max-w-lg text-base leading-relaxed" style={{ color: "#a08890" }}>
+          <p
+            className="mt-4 max-w-lg text-base leading-relaxed"
+            style={{ color: "#a08890" }}
+          >
             {FAQ_PAGE.subheading}
           </p>
         </motion.div>
@@ -166,8 +169,16 @@ export default function FaqPage() {
           className="mt-16 grid gap-4 sm:grid-cols-2"
         >
           {[
-            { label: "Warranty Policy", href: "/warranty", desc: "2-year coverage details" },
-            { label: "Returns & Refunds", href: "/returns", desc: "30-day hassle-free returns" },
+            {
+              label: "Warranty Policy",
+              href: "/warranty",
+              desc: "1-year coverage details",
+            },
+            {
+              label: "Returns & Refunds",
+              href: "/returns",
+              desc: "30-day hassle-free returns",
+            },
           ].map((link) => (
             <Link
               key={link.href}
