@@ -41,18 +41,30 @@ const cardVariants: Variants = {
 // ── Star rating ───────────────────────────────────────────────────────────────
 
 function StarRating({ count }: { count: number }) {
+  const pct = (count / 5) * 100;
   return (
-    <div className="flex gap-0.5">
+    <div className="relative flex gap-0.5">
+      {/* Empty star layer */}
       {Array.from({ length: 5 }).map((_, i) => (
         <Star
           key={i}
           className="h-3.5 w-3.5"
-          style={{
-            color: i < count ? "#d4a843" : "rgba(212,168,67,0.25)",
-            fill: i < count ? "#d4a843" : "transparent",
-          }}
+          style={{ color: "rgba(212,168,67,0.25)", fill: "transparent" }}
         />
       ))}
+      {/* Filled star layer — clipped to exact rating width */}
+      <div
+        className="absolute inset-0 flex gap-0.5 overflow-hidden"
+        style={{ width: `${pct}%` }}
+      >
+        {Array.from({ length: 5 }).map((_, i) => (
+          <Star
+            key={i}
+            className="h-3.5 w-3.5 shrink-0"
+            style={{ color: "#d4a843", fill: "#d4a843" }}
+          />
+        ))}
+      </div>
     </div>
   );
 }

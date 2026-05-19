@@ -7,7 +7,8 @@
       "Bash(Select-Object FullName)",
       "WebFetch(domain:www.amazon.co.uk)",
       "Bash(Get-ChildItem -Path \"d:\\\\Data\\\\Portfolio Projects\\\\technyon-v3\\\\src\" -Recurse -Include \"*.ts\",\"*.tsx\")",
-      "Bash(Sort-Object FullName)"
+      "Bash(Sort-Object FullName)",
+      "WebFetch(domain:amzn.eu)"
     ]
   }
 }

@@ -17,11 +17,28 @@ const cardVariants: Variants = {
 };
 
 function StarRating({ count }: { count: number }) {
+  const pct = (count / 5) * 100;
   return (
-    <div className="flex gap-0.5">
-      {Array.from({ length: count }).map((_, i) => (
-        <Star key={i} className="h-4 w-4 fill-current" style={{ color: "#d4a843" }} />
+    <div className="relative flex gap-0.5">
+      {Array.from({ length: 5 }).map((_, i) => (
+        <Star
+          key={i}
+          className="h-4 w-4"
+          style={{ color: "rgba(212,168,67,0.25)", fill: "transparent" }}
+        />
       ))}
+      <div
+        className="absolute inset-0 flex gap-0.5 overflow-hidden"
+        style={{ width: `${pct}%` }}
+      >
+        {Array.from({ length: 5 }).map((_, i) => (
+          <Star
+            key={i}
+            className="h-4 w-4 shrink-0"
+            style={{ color: "#d4a843", fill: "#d4a843" }}
+          />
+        ))}
+      </div>
     </div>
   );
 }
@@ -65,7 +82,10 @@ export default function Products() {
               {PRODUCTS_SECTION.heading.replace("Our ", "")}
             </span>
           </h2>
-          <p className="mt-4 max-w-xl text-base leading-relaxed" style={{ color: "#a08890" }}>
+          <p
+            className="mt-4 max-w-xl text-base leading-relaxed"
+            style={{ color: "#a08890" }}
+          >
             {PRODUCTS_SECTION.subheading}
           </p>
         </motion.div>
@@ -79,8 +99,15 @@ export default function Products() {
           className="grid gap-6 md:grid-cols-2 lg:grid-cols-3"
         >
           {PRODUCTS.filter((p) => p.featured).map((product) => (
-            <motion.div key={product.id} variants={cardVariants} className="flex">
-              <GlassCard className="group flex w-full flex-col overflow-hidden" glowOnHover>
+            <motion.div
+              key={product.id}
+              variants={cardVariants}
+              className="flex"
+            >
+              <GlassCard
+                className="group flex w-full flex-col overflow-hidden"
+                glowOnHover
+              >
                 {/* Product image */}
                 <div
                   className="relative overflow-hidden"
@@ -136,7 +163,10 @@ export default function Products() {
                     </p>
                   </div>
 
-                  <p className="text-sm leading-relaxed" style={{ color: "#a08890" }}>
+                  <p
+                    className="text-sm leading-relaxed"
+                    style={{ color: "#a08890" }}
+                  >
                     {product.description}
                   </p>
 

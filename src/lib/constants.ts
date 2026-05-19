@@ -1,4 +1,4 @@
-import { Shield, Zap, Heart, Mail, Phone, MapPin } from "lucide-react";
+import { Shield, Zap, Heart, Mail, MapPin } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -186,7 +186,7 @@ export interface Product {
   /** Short feature pills — keep to 4 items max */
   features: string[];
   /** Star rating out of 5 */
-  rating: 1 | 2 | 3 | 4 | 5;
+  rating: 1 | 2 | 3 | 4 | 4.2 | 4.5 | 4.9 | 5;
   /** Display string shown next to rating — e.g. "2,847" */
   reviewCount: string;
   /** Full Amazon product URL */
@@ -220,21 +220,21 @@ export const PRODUCTS: Product[] = [
       "Android 11.0",
       "Screen Mirroring",
     ],
-    rating: 5,
-    reviewCount: "2,847",
+    rating: 4.5,
+    reviewCount: "500+",
     amazonUrl:
       "https://www.amazon.co.uk/Technyon-1080P-Ultra-FHD-Compatible/dp/B0F7GJ1PBH/ref=sr_1_1?crid=9L5UY9K7TC92&dib=eyJ2IjoiMSJ9.jOaHaeLjDClb9Fp-6csa6Q.R1zVEuXDVSOXWs0l57j92sD9tHZcbyky4TA8bGXmlWM&dib_tag=se&keywords=technyon&qid=1747642535&sprefix=%2Caps%2C543&sr=8-1",
     gradient:
       "linear-gradient(135deg, rgba(128,0,32,0.4) 0%, rgba(10,0,5,0.95) 60%, rgba(200,0,58,0.2) 100%)",
     accentColor: "#c8003a",
-    image: "/images/products/hy300pro.jpg",
+    image: "/images/products/hy300pro.png",
     featured: true,
   },
   {
     id: 2,
     name: "Technyon - Massage Gun",
     categoryId: "massagegun",
-    category: "Deep Tissue Massage Gun",
+    category: "Massage Gun",
     tagline: "Quiet percussion therapy for muscle recovery & pain relief",
     description:
       "99 speed settings and 8 interchangeable massage heads for targeted deep tissue recovery. Portable handheld design with quiet percussion technology and a carrying case — built for athletes and everyday pain relief.",
@@ -244,14 +244,14 @@ export const PRODUCTS: Product[] = [
       "Carrying Case",
       "Deep Tissue",
     ],
-    rating: 5,
-    reviewCount: "3,512",
+    rating: 4.9,
+    reviewCount: "100+",
     amazonUrl:
       "https://www.amazon.co.uk/Technyon-Massage-Gun-Deep-Tissue/dp/B0FFPKCYH5/ref=sr_1_1?dib=eyJ2IjoiMSJ9.lOREdyDrzwAnBW3MrA-tBg.SB1UASKhf8xM1iYWmQZnCJv-UJ0skjMIbBVmWUuS0ew&dib_tag=se&keywords=Technyon&qid=1765540518&s=computers&search-type=ss&sr=1-1-catcorr",
     gradient:
       "linear-gradient(135deg, rgba(212,168,67,0.2) 0%, rgba(10,0,5,0.95) 50%, rgba(128,0,32,0.35) 100%)",
     accentColor: "#d4a843",
-    image: "/images/products/massagegun.jpg",
+    image: "/images/products/massagegun.png",
     featured: true,
   },
   {
@@ -269,57 +269,80 @@ export const PRODUCTS: Product[] = [
       "Android 11.0",
       "Portable Design",
     ],
-    rating: 5,
-    reviewCount: "1,923",
+    rating: 4.2,
+    reviewCount: "200+",
     amazonUrl:
       "https://www.amazon.co.uk/Technyon-Projector-Theater-Outdoor-Gaming/dp/B0F9VWG3DW/ref=sr_1_2?dib=eyJ2IjoiMSJ9.5MA7-XLtOebKO79Dvqr010E8PETF7NpSDZOAHK93GLc.lev0oGMXLR9LNMgBu0BIxxA6dYZ0nSXY7DJbNeXR2Qc&dib_tag=se&m=A161RUNEUG288T&marketplaceID=A1F83G8C2ARO7P&qid=1748608034&s=merchant-items&sr=1-2",
     gradient:
       "linear-gradient(135deg, rgba(128,0,32,0.3) 0%, rgba(10,0,5,0.95) 50%, rgba(212,168,67,0.15) 100%)",
     accentColor: "#800020",
-    image: "/images/products/hy300ultra.jpg",
+    image: "/images/products/hy300ultra.png",
     featured: true,
   },
   {
     id: 4,
     name: "Technyon - HY260 Pro",
     categoryId: "projector",
-    category: "4K Laser Projector",
-    tagline: "Laser-precision color for the ultimate home cinema",
+    category: "1080P Smart Projector",
+    tagline: "Android 14.0 smart projector with 12000 lumens for home theater & gaming",
     description:
-      "Triple-laser RGB technology delivers 150% Rec.709 color coverage. At 5000 ANSI lumens and 4K resolution it fills a 300-inch screen without breaking a sweat.",
-    features: ["Triple Laser RGB", "5000 ANSI Lumens", '300" Screen', "HDR10+"],
-    rating: 5,
-    reviewCount: "1,204",
+      "Native 1080P Full HD with 4K support and 12000 lumens, running Android 14.0 with 5000+ built-in apps. Dual-band WiFi, Bluetooth 5.0, auto-focus, and ultra-portable design — HDMI, USB and AV compatible for home cinema, gaming, and business.",
+    features: ["Android 14.0", "12000 Lumens", "1080P + 4K Support", "Auto Focus"],
+    rating: 4.5,
+    reviewCount: "100+",
     amazonUrl:
       "https://www.amazon.co.uk/Projector-Android-Portable-Mirroring-Compatible/dp/B0FP9QG7NJ/ref=sr_1_6?dib=eyJ2IjoiMSJ9.5MA7-XLtOebKO79Dvqr01zurK3B61sNC80pYAjvXJQrGjHj071QN20LucGBJIEps.O4gd_2fBWDukrDgFv03nKNNqN21voIMMeUZX5BffsAY&dib_tag=se&keywords=Technyon&qid=1765540518&s=computers&search-type=ss&sr=1-6&th=1",
     gradient:
       "linear-gradient(135deg, rgba(200,0,58,0.35) 0%, rgba(10,0,5,0.95) 55%, rgba(128,0,32,0.25) 100%)",
     accentColor: "#c8003a",
-    image: "/images/products/hy260pro.jpg",
+    image: "/images/products/hy260pro.png",
     featured: false,
   },
   {
     id: 5,
     name: "Technyon - Massage Gun Heat & Cold",
     categoryId: "massagegun",
-    category: "Compact Massage Gun",
-    tagline: "Full-power recovery in a palm-sized package",
+    category: "Heat & Cold Massage Gun",
+    tagline: "Full-metal heat & cold therapy gun for deep tissue muscle relief",
     description:
-      "All the percussive power of a full-size gun packed into a 0.6 lb body. 20 speeds, 4 targeted heads, and a silent 38dB motor — fits in any gym bag.",
+      "5-level pressure-adaptive motor reaches 6mm deep with heat and cold therapy for enhanced recovery. Full-metal aluminium body, 4 waterproof silicone heads, 8-hour USB-C battery — 0.47kg with carry case included.",
     features: [
-      "20 Speed Settings",
-      "4 Massage Heads",
-      "6hr Battery",
-      "38dB Whisper",
+      "Heat & Cold Therapy",
+      "5 Speed Levels",
+      "4 Silicone Heads",
+      "8hr Battery",
     ],
-    rating: 4,
-    reviewCount: "987",
+    rating: 5,
+    reviewCount: "100+",
     amazonUrl:
       "https://www.amazon.co.uk/Massage-Technyon-Full-Metal-Powerful-Massager/dp/B0GGDM2RJ5/ref=sr_1_3?dib=eyJ2IjoiMSJ9.5MA7-XLtOebKO79Dvqr01_WUIskbEhRkgzHXyMJ84qvGjHj071QN20LucGBJIEps.LuQtc-jD6LgVVfEi39fwZK5onB1u7XQjDti8vhIrok4&dib_tag=se&m=A161RUNEUG288T&marketplaceID=A1F83G8C2ARO7P&qid=1779104058&s=merchant-items&sr=1-3",
     gradient:
       "linear-gradient(135deg, rgba(212,168,67,0.25) 0%, rgba(10,0,5,0.95) 55%, rgba(200,0,58,0.2) 100%)",
     accentColor: "#d4a843",
-    image: "/images/products/massagegunhc.jpg",
+    image: "/images/products/massagegunhc.png",
+    featured: false,
+  },
+  {
+    id: 6,
+    name: "Technyon - Massage Gun",
+    categoryId: "massagegun",
+    category: "Portable Massage Gun",
+    tagline: "Pressure-adaptive deep tissue relief in an ultra-portable package",
+    description:
+      "5-level pressure-adaptive motor reaches 6mm deep into muscles at under 45dB. Four waterproof silicone heads, 8-hour USB-C rechargeable battery, and a 0.47kg aluminium body — includes carry bag for gym, office, or travel.",
+    features: [
+      "5 Speed Levels",
+      "4 Silicone Heads",
+      "8hr Battery",
+      "45dB Quiet Motor",
+    ],
+    rating: 5,
+    reviewCount: "100+",
+    amazonUrl: "https://amzn.eu/d/0bLOwDCp",
+    gradient:
+      "linear-gradient(135deg, rgba(128,0,32,0.3) 0%, rgba(10,0,5,0.95) 50%, rgba(212,168,67,0.15) 100%)",
+    accentColor: "#800020",
+    image: "/images/products/massagegundt.png",
     featured: false,
   },
 ];
@@ -376,7 +399,7 @@ export const TESTIMONIALS: Testimonial[] = [
   {
     id: 1,
     quote:
-      "The HY300 Ultra completely transformed my home theater setup. Crystal clear 4K at a price that makes sense. The colors are vibrant, the setup was effortless, and the picture quality rivals systems that cost three times as much.",
+      "The HY300 Ultra completely transformed my home theater setup. Crystal clear 1080P picture at a price that makes sense. The colors are vibrant, the setup was effortless, and the picture quality rivals systems that cost three times as much.",
     name: "Marcus T.",
     badge: "Verified Amazon Buyer",
     product: "HY300 Ultra — Smart Projector",
@@ -401,7 +424,7 @@ export const TESTIMONIALS: Testimonial[] = [
       "I take the HY260 Pro everywhere. Camping, hotel rooms — it just works flawlessly every time. I've had cheaper portables that overheat or lose focus. This one is rock solid. Genuinely impressed by how compact it is.",
     name: "Jordan K.",
     badge: "Verified Amazon Buyer",
-    product: "HY260 Pro — 4K Projector",
+    product: "HY260 Pro — Smart Projector",
     initials: "JK",
     accentColor: "#800020",
     bgColor: "rgba(128,0,32,0.25)",
@@ -609,7 +632,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: "Products",
     question: "What resolution do Technyon projectors support?",
     answer:
-      "Our projectors range from 1080p Full HD (HY300 Pro+, HY300 Ultra) up to 4K with triple-laser RGB technology (HY260 Pro). All models support HDR for vivid, accurate colour reproduction.",
+      "All Technyon projectors output crisp 1080P Full HD. The HY300 Pro+ and HY300 Ultra deliver 12,000 lumens with Android 11.0, while the HY260 Pro runs Android 14.0 and also accepts 4K input signals for the sharpest possible downscaled picture.",
   },
   {
     id: 3,

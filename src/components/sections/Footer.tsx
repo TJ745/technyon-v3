@@ -272,6 +272,11 @@ function FooterColumn({
             <li key={link.label}>
               <Link
                 href={link.href}
+                onClick={
+                  link.href === "/"
+                    ? () => window.scrollTo({ top: 0, behavior: "smooth" })
+                    : undefined
+                }
                 className="text-sm transition-colors duration-200"
                 style={{ color: "#a08890" }}
                 onMouseEnter={(e) => {

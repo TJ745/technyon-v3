@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useCallback, useRef } from "react";
+import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence, type Variants } from "framer-motion";
 import Link from "next/link";
 import { ShoppingBag, Menu, X } from "lucide-react";
@@ -63,8 +63,6 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState("");
   const [mobileOpen, setMobileOpen] = useState(false);
-  const drawerRef = useRef<HTMLDivElement>(null);
-
   // Scroll: glass effect + active section
   useEffect(() => {
     function onScroll() {
@@ -183,6 +181,11 @@ export default function Navbar() {
                   ) : (
                     <Link
                       href={link.href}
+                      onClick={
+                        link.href === "/"
+                          ? () => window.scrollTo({ top: 0, behavior: "smooth" })
+                          : undefined
+                      }
                       className="relative flex flex-col items-center px-4 py-2 text-sm font-medium tracking-wide outline-none transition-colors duration-200"
                       style={{ color: active ? "#f5f0f2" : "#a08890" }}
                       onMouseEnter={(e) => {
@@ -313,7 +316,6 @@ export default function Navbar() {
             {/* Drawer card */}
             <motion.div
               key="drawer"
-              ref={drawerRef}
               variants={drawerVariants}
               initial="hidden"
               animate="visible"
@@ -372,7 +374,10 @@ export default function Navbar() {
                       ) : (
                         <Link
                           href={link.href}
-                          onClick={closeMobile}
+                          onClick={() => {
+                            if (link.href === "/") window.scrollTo({ top: 0, behavior: "smooth" });
+                            closeMobile();
+                          }}
                           className="flex items-center justify-between rounded-xl px-4 py-3.5 text-sm font-medium tracking-wide transition-colors duration-150"
                           style={{
                             background: active
