@@ -21,7 +21,7 @@ export const SITE = {
 
   /** Meta keywords — comma-separated */
   keywords:
-    "Technyon, projectors, massage guns, 4K projector, percussion massager, premium tech",
+    "Technyon, projectors, massage guns, 1080P projector, percussion massager, premium tech",
 
   /** Open Graph title */
   ogTitle: "Technyon — Engineered for Excellence",
@@ -79,7 +79,7 @@ export const HERO = {
 
   /** Paragraph below the headline */
   subheadline:
-    "Technyon redefines what premium means — from cinema-grade 4K projectors to precision-engineered massage guns. Trusted by thousands of Amazon customers who refuse to compromise on quality.",
+    "Technyon redefines what premium means — from cinema-grade 1080P projectors to precision-engineered massage guns. Trusted by thousands of Amazon customers who refuse to compromise on quality.",
 
   cta: {
     /** Primary (filled maroon) button */
@@ -92,15 +92,8 @@ export const HERO = {
     secondaryHref: "#products",
   },
 
-  /** Three small stats rendered below the CTAs */
-  trustStats: [
-    { value: "10K+", label: "Units Sold" },
-    { value: "4.8★", label: "Avg Rating" },
-    { value: "99%", label: "Satisfaction" },
-  ],
-
   /** Floating chips on the 3-D projector mockup */
-  featureChips: ["4K Ultra HD", "Smart Projection"],
+  featureChips: ["1080P Full HD", "Smart Projection"],
 
   /** Scroll-indicator label at the bottom of the hero */
   scrollLabel: "Scroll",
@@ -186,7 +179,7 @@ export interface Product {
   /** Short feature pills — keep to 4 items max */
   features: string[];
   /** Star rating out of 5 */
-  rating: 1 | 2 | 3 | 4 | 4.2 | 4.5 | 4.9 | 5;
+  rating: number;
   /** Display string shown next to rating — e.g. "2,847" */
   reviewCount: string;
   /** Full Amazon product URL */
@@ -220,8 +213,8 @@ export const PRODUCTS: Product[] = [
       "Android 11.0",
       "Screen Mirroring",
     ],
-    rating: 4.5,
-    reviewCount: "500+",
+    rating: 3.7,
+    reviewCount: "668",
     amazonUrl:
       "https://www.amazon.co.uk/Technyon-1080P-Ultra-FHD-Compatible/dp/B0F7GJ1PBH/ref=sr_1_1?crid=9L5UY9K7TC92&dib=eyJ2IjoiMSJ9.jOaHaeLjDClb9Fp-6csa6Q.R1zVEuXDVSOXWs0l57j92sD9tHZcbyky4TA8bGXmlWM&dib_tag=se&keywords=technyon&qid=1747642535&sprefix=%2Caps%2C543&sr=8-1",
     gradient:
@@ -244,8 +237,8 @@ export const PRODUCTS: Product[] = [
       "Carrying Case",
       "Deep Tissue",
     ],
-    rating: 4.9,
-    reviewCount: "100+",
+    rating: 4.5,
+    reviewCount: "11",
     amazonUrl:
       "https://www.amazon.co.uk/Technyon-Massage-Gun-Deep-Tissue/dp/B0FFPKCYH5/ref=sr_1_1?dib=eyJ2IjoiMSJ9.lOREdyDrzwAnBW3MrA-tBg.SB1UASKhf8xM1iYWmQZnCJv-UJ0skjMIbBVmWUuS0ew&dib_tag=se&keywords=Technyon&qid=1765540518&s=computers&search-type=ss&sr=1-1-catcorr",
     gradient:
@@ -269,8 +262,8 @@ export const PRODUCTS: Product[] = [
       "Android 11.0",
       "Portable Design",
     ],
-    rating: 4.2,
-    reviewCount: "200+",
+    rating: 3.7,
+    reviewCount: "178",
     amazonUrl:
       "https://www.amazon.co.uk/Technyon-Projector-Theater-Outdoor-Gaming/dp/B0F9VWG3DW/ref=sr_1_2?dib=eyJ2IjoiMSJ9.5MA7-XLtOebKO79Dvqr010E8PETF7NpSDZOAHK93GLc.lev0oGMXLR9LNMgBu0BIxxA6dYZ0nSXY7DJbNeXR2Qc&dib_tag=se&m=A161RUNEUG288T&marketplaceID=A1F83G8C2ARO7P&qid=1748608034&s=merchant-items&sr=1-2",
     gradient:
@@ -288,8 +281,8 @@ export const PRODUCTS: Product[] = [
     description:
       "Native 1080P Full HD with 4K support and 12000 lumens, running Android 14.0 with 5000+ built-in apps. Dual-band WiFi, Bluetooth 5.0, auto-focus, and ultra-portable design — HDMI, USB and AV compatible for home cinema, gaming, and business.",
     features: ["Android 14.0", "12000 Lumens", "1080P + 4K Support", "Auto Focus"],
-    rating: 4.5,
-    reviewCount: "100+",
+    rating: 3.9,
+    reviewCount: "17",
     amazonUrl:
       "https://www.amazon.co.uk/Projector-Android-Portable-Mirroring-Compatible/dp/B0FP9QG7NJ/ref=sr_1_6?dib=eyJ2IjoiMSJ9.5MA7-XLtOebKO79Dvqr01zurK3B61sNC80pYAjvXJQrGjHj071QN20LucGBJIEps.O4gd_2fBWDukrDgFv03nKNNqN21voIMMeUZX5BffsAY&dib_tag=se&keywords=Technyon&qid=1765540518&s=computers&search-type=ss&sr=1-6&th=1",
     gradient:
@@ -313,7 +306,7 @@ export const PRODUCTS: Product[] = [
       "8hr Battery",
     ],
     rating: 5,
-    reviewCount: "100+",
+    reviewCount: "6",
     amazonUrl:
       "https://www.amazon.co.uk/Massage-Technyon-Full-Metal-Powerful-Massager/dp/B0GGDM2RJ5/ref=sr_1_3?dib=eyJ2IjoiMSJ9.5MA7-XLtOebKO79Dvqr01_WUIskbEhRkgzHXyMJ84qvGjHj071QN20LucGBJIEps.LuQtc-jD6LgVVfEi39fwZK5onB1u7XQjDti8vhIrok4&dib_tag=se&m=A161RUNEUG288T&marketplaceID=A1F83G8C2ARO7P&qid=1779104058&s=merchant-items&sr=1-3",
     gradient:
@@ -337,7 +330,7 @@ export const PRODUCTS: Product[] = [
       "45dB Quiet Motor",
     ],
     rating: 5,
-    reviewCount: "100+",
+    reviewCount: "6",
     amazonUrl: "https://amzn.eu/d/0bLOwDCp",
     gradient:
       "linear-gradient(135deg, rgba(128,0,32,0.3) 0%, rgba(10,0,5,0.95) 50%, rgba(212,168,67,0.15) 100%)",
@@ -379,6 +372,8 @@ export const PRODUCTS_PAGE = {
 
 export interface Testimonial {
   id: number;
+  /** Star rating out of 5 */
+  rating: number;
   /** The review body — plain text, no HTML entities needed */
   quote: string;
   /** Customer display name */
@@ -398,34 +393,37 @@ export interface Testimonial {
 export const TESTIMONIALS: Testimonial[] = [
   {
     id: 1,
+    rating: 5,
     quote:
-      "The HY300 Ultra completely transformed my home theater setup. Crystal clear 1080P picture at a price that makes sense. The colors are vibrant, the setup was effortless, and the picture quality rivals systems that cost three times as much.",
-    name: "Marcus T.",
-    badge: "Verified Amazon Buyer",
-    product: "HY300 Ultra — Smart Projector",
-    initials: "MT",
+      "So this arrived this evening, took me a bit of time to set up. When i first plugged in, I couldn't see the screen well, turns out I just needed to adjust the leads. I wanted one to lay in bed at night, while waiting for my ASD children to go to sleep so I'm upstairs. Picture quality seems good, able to log in to Netflix and Disney so is a bonus. Can see quite well on my walls, good quality sound and picture. I'm quite happy with it.",
+    name: "Caroline",
+    badge: "Verified Purchase",
+    product: "HY300 Pro+ — Smart Projector",
+    initials: "C",
     accentColor: "#c8003a",
     bgColor: "rgba(200,0,58,0.15)",
   },
   {
     id: 2,
+    rating: 5,
     quote:
-      "My lower back pain is gone after 2 weeks of using the Massage Gun with Heat & Cold. This thing is a game changer. The deep percussion feels nothing like cheaper guns I've tried — it actually reaches the muscle. Worth every penny.",
-    name: "Priya S.",
-    badge: "Verified Amazon Buyer",
-    product: "Massage Gun Heat & Cold",
-    initials: "PS",
+      "Brilliant. Only downside is it runs outs of battery quick when used on the highest setting but other than that I can\u2019t fault. It relieves my aches in my muscles in my legs after being on my feet for a long time.",
+    name: "Ml",
+    badge: "Verified Purchase",
+    product: "Massage Gun",
+    initials: "M",
     accentColor: "#d4a843",
     bgColor: "rgba(212,168,67,0.15)",
   },
   {
     id: 3,
+    rating: 4,
     quote:
-      "I take the HY260 Pro everywhere. Camping, hotel rooms — it just works flawlessly every time. I've had cheaper portables that overheat or lose focus. This one is rock solid. Genuinely impressed by how compact it is.",
-    name: "Jordan K.",
-    badge: "Verified Amazon Buyer",
-    product: "HY260 Pro — Smart Projector",
-    initials: "JK",
+      "Very good screen quality, the auto correction didn\u2019t work very well for me however it\u2019s easy to set a manual one, the speaker at 100 is very functional. The Bluetooth connection didn\u2019t work for my Sony over ear headphones however worked well with my Bluetooth IEMS with a slight glitch every hour or so. The item is heavy enough to resist being moved around and the build quality feels strong and high quality. Can\u2019t go wrong for \u00a350.",
+    name: "Luke Wade",
+    badge: "Verified Purchase",
+    product: "HY300 Ultra — Smart Projector",
+    initials: "LW",
     accentColor: "#800020",
     bgColor: "rgba(128,0,32,0.25)",
   },

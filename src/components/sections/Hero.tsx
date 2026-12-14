@@ -180,22 +180,6 @@ export default function Hero() {
               </Link>
             </motion.div>
 
-            {/* Trust signals */}
-            <motion.div variants={fadeUpVariant} className="flex items-center gap-6 pt-2">
-              {HERO.trustStats.map((stat) => (
-                <div key={stat.label} className="flex flex-col">
-                  <span
-                    className="font-display text-xl font-semibold"
-                    style={{ color: "#d4a843" }}
-                  >
-                    {stat.value}
-                  </span>
-                  <span className="text-xs" style={{ color: "#a08890" }}>
-                    {stat.label}
-                  </span>
-                </div>
-              ))}
-            </motion.div>
           </motion.div>
 
           {/* Right: 3D product mockup */}

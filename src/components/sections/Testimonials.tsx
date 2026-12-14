@@ -91,8 +91,12 @@ export default function Testimonials() {
                   {Array.from({ length: 5 }).map((_, i) => (
                     <Star
                       key={i}
-                      className="h-4 w-4 fill-current"
-                      style={{ color: "#d4a843" }}
+                      className="h-4 w-4"
+                      style={
+                        i < t.rating
+                          ? { color: "#d4a843", fill: "#d4a843" }
+                          : { color: "rgba(212,168,67,0.25)", fill: "transparent" }
+                      }
                     />
                   ))}
                 </div>
@@ -147,31 +151,6 @@ export default function Testimonials() {
               </GlassCard>
             </motion.div>
           ))}
-        </motion.div>
-
-        {/* Trust badge */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          className="mt-12 flex flex-col items-center gap-3"
-        >
-          <div className="flex gap-0.5">
-            {Array.from({ length: 5 }).map((_, i) => (
-              <Star key={i} className="h-5 w-5 fill-current" style={{ color: "#d4a843" }} />
-            ))}
-          </div>
-          <p className="text-sm" style={{ color: "#a08890" }}>
-            <span className="font-semibold" style={{ color: "#d4a843" }}>
-              {TESTIMONIALS_SECTION.averageRating}/5
-            </span>{" "}
-            average across{" "}
-            <span className="font-semibold" style={{ color: "#f5f0f2" }}>
-              {TESTIMONIALS_SECTION.totalReviews}
-            </span>{" "}
-            verified Amazon reviews
-          </p>
         </motion.div>
       </div>
     </section>
