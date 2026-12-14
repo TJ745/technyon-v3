@@ -1,4 +1,4 @@
-import { Shield, Zap, Heart, Mail, MapPin } from "lucide-react";
+import { Shield, Zap, Heart, MapPin } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -477,13 +477,6 @@ export interface ContactInfoRow {
 }
 
 export const CONTACT_INFO: ContactInfoRow[] = [
-  {
-    icon: Mail,
-    label: "Email Us",
-    value: SITE.contactEmail,
-    href: `mailto:${SITE.contactEmail}`,
-  },
-
   {
     icon: MapPin,
     label: "Location",
